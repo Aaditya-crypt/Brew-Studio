@@ -36,4 +36,8 @@ If you deploy it, set the host to serve `index.html` for all routes.
 - If the app is closed during a brew, it is completed when you next open it.
 
 <img width="1365" height="645" alt="image" src="https://github.com/user-attachments/assets/2cd82998-7431-429b-9b42-3e06b88a97de" />
+<img width="1365" height="645" alt="image" src="https://github.com/user-attachments/assets/3406df82-82fa-4a36-98e4-3ce22a465e47" />
+<img width="1365" height="644" alt="image" src="https://github.com/user-attachments/assets/75eb31aa-67c9-4be7-b63c-e731e5958096" />
+
+
 
