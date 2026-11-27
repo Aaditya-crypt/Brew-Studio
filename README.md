@@ -34,3 +34,6 @@ If you deploy it, set the host to serve `index.html` for all routes.
   Offline, an icon and system fonts are used instead. To use your own photos,
   put them in `public/` and change `image` in `src/data/presets.js`.
 - If the app is closed during a brew, it is completed when you next open it.
+
+<img width="1365" height="645" alt="image" src="https://github.com/user-attachments/assets/2cd82998-7431-429b-9b42-3e06b88a97de" />
+
